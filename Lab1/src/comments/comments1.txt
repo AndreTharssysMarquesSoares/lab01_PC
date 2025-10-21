@@ -1,0 +1,13 @@
+Alunos: André Tharssys Marques Soares (123110543) e Jônathas Alves Jorge (123110541)
+
+Algoritmo Serial - Análise:
+
+    Por se tratar de um Algoritmo Serail ao executa-lo inumeras vezes temos que a ordem de execução das threads não se altera, visto que as threads são executadas de maneira sequencial.
+
+    Tempo minimo: Para e execucao do executeLogSetup() temos 4s para sua execução, sendo um tempo estabelecido fixo 
+e para a execucao da thread da funcao executeResourceCheck() temos como tempo minimo para cada execucao de 1s, logo como temos 5 ciclos, resulta-se em 5s,
+totalizando 9s de tempo minimo.
+
+    Tempo maximo: Para e execucao do executeLogSetup() temos 4s para sua execução, sendo um tempo estabelecido fixo 
+e para a execucao da thread da funcao executeResourceCheck() temos como tempo maximo para cada ciclo 3s, logo como temos 5 ciclos, resulta-se em 15s,
+totalizando 19s de tempo maximo.

@@ -1,0 +1,16 @@
+Alunos: André Tharssys Marques Soares (123110543) e Jônathas Alves Jorge (123110541)
+
+Algoritmo Concorrente - Análise:
+
+Q1: Sim, há algo diferente. Ao executar esse codigo, verificamos que a funcao main termina antes da execucao das threads e temos que a execucao da thread criada na instancia logSetupTask continua
+iniciando antes, porém termina entre a execucao das thread da instancia ResourceCheckTask, a qual, anteriormente, no algoritmo serial a thread da instancia logSetupTask iniciava e terminava antes
+do inicio da execucao das demais threads.
+
+Q2: Agora durante a execução no terminal conseguimos visualizar de forma mais explicita qual thread esta responsável por cada tarefa, identificando cada uma pelo seu nome. Sim, antes a maneira de identificar 
+qual thread era responsável por cada tarefa, qual thread estava em execução ou qual thread ja se encontrava como finalizada era mais dificil, agora com a adição dos nomes ao construtor das threads, sua visualizacao ficou
+mais fácil.
+
+Q3: A thread principal agora no algoritmo concorrente se inicia normalmente, antes da inicialização das demais threads, e finaliza sua execução antes das threads filhas, evento que não era visto na execução do algoritmo serial, onde
+ela iniciava antes de todas as threads filhas e aguardava todas finalizarem para poder finalizar sua execução. A thread principal inicia antes de todas as demais e finalizar sua execução antes das Thread filhas terminarem sua execução.
+
+Q4: Após a inserção do trecho de codigo sugerido a thread principal (main) iniciou sua execução normalmente e teve que esperar as threads filhas finalizarem suas execuções para poder finalizar a sua, como anteriormente no algoritmo serial
