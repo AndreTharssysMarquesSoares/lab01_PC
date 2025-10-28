@@ -1,3 +1,5 @@
+package java.concurrent;
+
 import java.lang.Thread;
 import java.lang.Runnable;
 import java.util.Random; // Importação necessária para tempo aleatório
